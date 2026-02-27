@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="hero">
+  <h1>🍽️ Spice Garden</h1>
+  <p>Delicious Food • Fast Ordering • Easy Booking</p>
+</div>
+
+<div class="container">
+
+  <h2>🍴 Our Menu</h2>
+  <div id="menu" class="menu-grid"></div>
+
+  <h2>🛒 Your Cart</h2>
+  <ul id="cart"></ul>
+  <h3>Total: $<span id="total">0</span></h3>
+
+  <h2>🚚 Order Type</h2>
+  <select id="orderType">
+    <option value="Takeaway">Takeaway</option>
+    <option value="Table Booking">Table Booking</option>
+  </select>
+
+  <button class="primary-btn" onclick="placeOrder()">Place Order</button>
+
+  <h2 id="confirmation"></h2>
+
+  <hr>
+
+  <h2>🔐 Admin Add Menu Item</h2>
+  <input type="text" id="newItem" placeholder="Item Name">
+  <input type="number" id="newPrice" placeholder="Price">
+  <input type="text" id="newImage" placeholder="Image URL">
+  <button onclick="addMenuItem()">Add Item</button>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
